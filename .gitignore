@@ -1,0 +1,5 @@
+# Real attendance exports and reports hold personal data: keep them out of git.
+*.dat
+*.xlsx
+!examples/*.dat
+__pycache__/
