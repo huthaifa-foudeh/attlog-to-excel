@@ -49,3 +49,6 @@ python attlog_to_excel.py examples/sample_attlog.dat -n examples/names.csv --lan
 Attendance logs and names are personal data. The `.gitignore` keeps `*.dat` and `*.xlsx` out of the repository (apart from the made-up sample), so a real export is not committed by accident.
 
 Made by Huthaifa Foudeh.
+
+## License
+[MIT](LICENSE)
